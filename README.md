@@ -1,94 +1,59 @@
-<h1 align="center">Hi 👋, I'm Abdallah Elkilany</h1>
-<h3 align="center">Backend .NET Engineer | Payments • Microservices • Scalable Systems</h3>
+# Abdallah Elkilany
+
+**Full Stack Engineer**  
+Cairo, Egypt  
+ASP.NET Core · React + Vite · SQL Server · Payments · Production delivery
+
+I build complete production features across database, backend, frontend, and deployment. I can take a feature from schema and API design through UI, release, and live issue fixing.
+
+Currently a Full Stack Engineer at [Qudra-Tech](https://www.linkedin.com/company/qudratech), working on parking, subscription billing, and e-commerce platforms.
+
+- LinkedIn: [abdalla-elkilany-003559207](https://www.linkedin.com/in/abdalla-elkilany-003559207/)
+- Email: [abdallah_elkilany@hotmail.com](mailto:abdallah_elkilany@hotmail.com)
 
 ---
 
-##  About Me
+## What I do
 
-Backend-focused .NET Engineer with 2+ years of experience building **production-grade systems**.
+- Design and implement end-to-end features: database, APIs, UI, and deployment
+- Build ASP.NET Core backends and React + Vite frontends
+- Deliver billing, checkout, and payment flows with Tap, Apple Pay, and Tabby
+- Diagnose and fix production issues after release
 
-I specialize in:
-- 💳 Payment integrations & checkout systems  
-- ⚙️ Backend architecture & microservices  
-- ⚡ Event-driven systems (Kafka, Redis)  
-- 🧠 Real-world business logic (pricing, transactions, workflows)
+## Production work
 
-I’ve worked on **parking systems, smart delivery platforms, and e-commerce backends**, owning critical modules from design to production.
+### Dynamic pricing engine
+Reusable parking rate engine for checkout, cashier, visitor, and ticketless flows. Supports day/time windows, overnight stays, duration tiers, package ladders, and open-end rates.
 
-👉 Currently open to **remote backend opportunities**
+### Subscription management system
+ASP.NET Core 8 API plus React + Vite staff console and customer portal. Covers contracts, proration, renewals, entitlements, Tap / Apple Pay checkout, and EN/AR workflows.
 
----
+### UBOX / USmartBox
+ASP.NET Core 8 storefront and checkout with OTP login, orders, Tap / Apple Pay / Tabby payments, ZATCA invoices, and server-side price, VAT, and stock checks.
 
-##  Core Expertise
+## Selected public projects
 
-- ASP.NET Core / .NET  
-- REST APIs & System Design  
-- Microservices Architecture  
-- Event-Driven Systems (Kafka, RabbitMQ)  
-- Redis / Caching Strategies  
-- Payment Integrations (Apple Pay, Tap, Installments)
+| Project | Stack | What it shows |
+|---|---|---|
+| [DeskFlow](https://github.com/Kilany99/DeskFlow) | .NET, React + Vite, PostgreSQL, JWT | Multi-tenant helpdesk with API, auth, and frontend |
+| [ParkingSystem](https://github.com/Kilany99/ParkingSystem) | ASP.NET Core, SQL Server, JWT, Docker | Parking reservations, QR codes, payments, background jobs |
+| [Parking-System](https://github.com/Kilany99/Parking-System) | React, TypeScript | Parking admin and user frontend |
+| [ParkingSystemAndroid](https://github.com/Kilany99/ParkingSystemAndroid) | Kotlin | Parking mobile client |
+| [TimeLockService](https://github.com/Kilany99/TimeLockService) | .NET 8 Worker Service | Windows service, firewall rules, DNS filtering, tamper detection |
+| [task-manager](https://github.com/Kilany99/task-manager) | React Native, TypeScript | Mobile CRUD app with navigation and typed state |
 
----
+## Tech stack
 
-## 💼 Highlight Projects
+**Backend:** C#, ASP.NET Core, .NET 7/8, REST APIs, EF Core, ASP.NET MVC  
+**Frontend:** React, Vite, TypeScript, JavaScript, Razor, HTML, CSS  
+**Data:** SQL Server, PostgreSQL, Entity Framework  
+**Payments:** Tap Payments, Apple Pay, Tabby, E-Finance  
+**Delivery:** Git, Azure DevOps, GitHub Actions, Docker, xUnit, production troubleshooting
 
-###  Parking Management System
-- Designed **dynamic pricing engine (tier-based + time-based)**
-- Implemented complex **checkout & billing logic**
-- Built scalable backend services using .NET Core
+## Experience
 
----
+- **Qudra-Tech** — Full Stack Engineer, Apr 2025 – Present
+- **Egyptian Education Development Fund** — Software Engineer, Dec 2024 – Apr 2025
+- **Helwan University** — B.E. Computer and Systems Engineering, 2017 – 2022
 
-###  Smart Delivery & E-commerce Platform
-- Built full **checkout flow & payment integrations**
-- Integrated Apple Pay, Tap, installment providers
-- Managed orders, transactions, and user workflows
-
----
-
-###  Real-Time Order Tracking System  
-🔗 https://github.com/Kilany99/order-tracking-system
-
-- Microservices architecture with **.NET 9**
-- CQRS + Event-driven design using Kafka  
-- Real-time updates via SignalR  
-- Multi-database (PostgreSQL + MongoDB + Redis)
-
----
----
-
-## 🧩 Additional Experience
-
-- Built AI-powered solutions using Python and LLM tools (Ollama, RAG systems)
-- Developed embedded systems projects using low-level programming (8086, Assembly)
-- Worked on multiple full-stack applications combining backend + frontend
-
-> These experiences strengthen my problem-solving skills and system-level understanding.
-##  Tech Stack
-
-**Backend:**  
-.NET Core • ASP.NET • Microservices • REST APIs  
-
-**Data & Messaging:**  
-SQL Server • PostgreSQL • MongoDB • Redis • Kafka  
-
-**Frontend (supporting):**  
-Angular • TypeScript  
-
-**Tools:**  
-Docker • GitHub Actions • Linux  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kilany99&show_icons=true&theme=tokyonight" />
-</p>
-
----
-
-##  Connect
-
-- 💼 LinkedIn: https://linkedin.com/in/abdalla-elkilany-003559207  
-- 📧 Email: abdallah_elkilany@hotmail.com  
+Open to full stack and backend .NET roles.
