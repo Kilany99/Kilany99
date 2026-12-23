@@ -111,9 +111,9 @@ ASP.NET Core 8 storefront and checkout with OTP login, orders, Tap / Apple Pay /
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kilany99/Kilany99/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kilany99/Kilany99/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/Kilany99/Kilany99/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/github-contribution-grid-snake.svg" />
+  <img alt="Animated contribution snake" src="./assets/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 </div>
