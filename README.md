@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Abdallah%20Elkilany&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Engineer&descSize=20&descAlignY=72" width="100%" alt="Abdallah Elkilany" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Abdallah%20Elkilany&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Engineer&descSize=20&descAlignY=72" width="100%" alt="Abdallah Elkilany, Full Stack Engineer" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDAE&center=true&vCenter=true&width=720&lines=Full+Stack+Engineer;ASP.NET+Core+%2B+React+%2B+Vite;Database+%C2%B7+Backend+%C2%B7+Frontend+%C2%B7+Deployment;Payments%2C+billing%2C+and+production+fixes" alt="Typing animation" />
-</a>
+<img src="./assets/typing.svg" alt="Full Stack Engineer. ASP.NET Core + React + Vite. Database, backend, frontend, and deployment. Payments, billing, and production fixes." />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Kilany99&label=Profile%20views&color=2C5364&style=for-the-badge" alt="Profile views" />
@@ -65,7 +63,9 @@ ASP.NET Core 8 storefront and checkout with OTP login, orders, Tap / Apple Pay /
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=cs,dotnet,react,vite,ts,js,html,css,postgres,docker,git,githubactions&theme=dark&perline=12)
+![Backend and delivery](https://skillicons.dev/icons?i=cs,dotnet,visualstudio,azure,git,githubactions,docker&theme=dark&perline=7)
+
+![Frontend and data](https://skillicons.dev/icons?i=react,vite,ts,js,html,css,postgres&theme=dark&perline=7)
 
 </div>
 
@@ -79,16 +79,42 @@ ASP.NET Core 8 storefront and checkout with OTP login, orders, Tap / Apple Pay /
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kilany99&theme=tokyonight" height="160" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kilany99&theme=tokyonight" height="160" alt="Most committed languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kilany99&theme=tokyonight" alt="GitHub profile details and contribution chart" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kilany99&show_icons=true&hide=prs,issues,contribs&hide_rank=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats card" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kilany99&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages" />
+<table>
+  <tr>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kilany99&theme=tokyonight" height="170" alt="GitHub totals: stars, commits, pull requests, issues" />
+    </td>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kilany99&theme=tokyonight" height="170" alt="Top languages by commit" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kilany99&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
+    </td>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kilany99&theme=tokyonight" height="170" alt="Top languages by repository" />
+    </td>
+  </tr>
+</table>
 
 <img src="https://streak-stats.demolab.com/?user=Kilany99&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kilany99&theme=tokyonight" height="160" alt="Repos per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kilany99&theme=tokyonight&utcOffset=2" height="160" alt="Productive time" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kilany99&theme=tokyonight&utcOffset=2" height="170" alt="Most productive commit hours" />
+
+</div>
+
+## Contribution activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kilany99/Kilany99/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kilany99/Kilany99/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/Kilany99/Kilany99/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 

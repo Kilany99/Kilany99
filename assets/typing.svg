@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="52" viewBox="0 0 610 52" role="img" aria-label="Full Stack Engineer. ASP.NET Core + React + Vite. Database, backend, frontend, and deployment.">
+  <title>Full Stack Engineer</title>
+  <rect width="610" height="52" fill="none" />
+  <style>
+    text {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 22px;
+      font-weight: 600;
+      fill: #38BDAE;
+    }
+  </style>
+  <defs>
+    <clipPath id="clip0">
+      <rect x="18" y="0" width="250.80" height="52">
+        <animate attributeName="width" values="0;0;250.80;250.80;0;0" keyTimes="0;0.01486;0.07699;0.14833;0.17995;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" calcMode="linear" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip1">
+      <rect x="18" y="0" width="0" height="52">
+        <animate attributeName="width" values="0;0;356.40;356.40;0;0" keyTimes="0;0.19303;0.28132;0.35265;0.39760;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" calcMode="linear" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="18" y="0" width="0" height="52">
+        <animate attributeName="width" values="0;0;554.40;554.40;0;0" keyTimes="0;0.41068;0.54801;0.61934;0.68926;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" calcMode="linear" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="18" y="0" width="0" height="52">
+        <animate attributeName="width" values="0;0;514.80;514.80;0;0" keyTimes="0;0.70234;0.82986;0.90119;0.96611;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" calcMode="linear" />
+      </rect>
+    </clipPath>
+  </defs>
+  <g>
+    <text x="18" y="34" clip-path="url(#clip0)" opacity="1" textLength="250.80" lengthAdjust="spacingAndGlyphs">Full Stack Engineer
+      <animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;0.01486;0.17995;0.18055;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+    </text>
+    <text x="18" y="34" clip-path="url(#clip1)" opacity="0" textLength="356.40" lengthAdjust="spacingAndGlyphs">ASP.NET Core + React + Vite
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.19303;0.39760;0.39819;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+    </text>
+    <text x="18" y="34" clip-path="url(#clip2)" opacity="0" textLength="554.40" lengthAdjust="spacingAndGlyphs">Database · Backend · Frontend · Deployment
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.41068;0.68926;0.68985;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+    </text>
+    <text x="18" y="34" clip-path="url(#clip3)" opacity="0" textLength="514.80" lengthAdjust="spacingAndGlyphs">Payments, billing, and production fixes
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.70234;0.96611;0.96671;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+    </text>
+    <rect x="18" y="14" width="2.4" height="26" fill="#38BDAE" opacity="1">
+      <animate attributeName="x" values="18;18;268.80;268.80;18;18" keyTimes="0;0.01486;0.07699;0.14833;0.17995;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.01486;0.07699;0.14833;0.17995;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="1;0;1" dur="0.8s" begin="0.01s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="14" width="2.4" height="26" fill="#38BDAE" opacity="0">
+      <animate attributeName="x" values="18;18;374.40;374.40;18;18" keyTimes="0;0.19303;0.28132;0.35265;0.39760;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.19303;0.28132;0.35265;0.39760;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="1;0;1" dur="0.8s" begin="0.01s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="14" width="2.4" height="26" fill="#38BDAE" opacity="0">
+      <animate attributeName="x" values="18;18;572.40;572.40;18;18" keyTimes="0;0.41068;0.54801;0.61934;0.68926;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.41068;0.54801;0.61934;0.68926;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="1;0;1" dur="0.8s" begin="0.01s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="14" width="2.4" height="26" fill="#38BDAE" opacity="0">
+      <animate attributeName="x" values="18;18;532.80;532.80;18;18" keyTimes="0;0.70234;0.82986;0.90119;0.96611;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.70234;0.82986;0.90119;0.96611;1" dur="16.82s" begin="0.01s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="1;0;1" dur="0.8s" begin="0.01s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
